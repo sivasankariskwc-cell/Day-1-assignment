@@ -1,0 +1,34 @@
+SOFTWRAE TESTING ASSINGMENT
+Software testing involve evaluating software to find bugs ,ensure it meets requirements and work as expected.
+DIFFERENCE BETWEEN QA AND QC
+      QA-Quality assurance
+         *QA focuses on preventing defects.
+         *Its a process orientened approach to ensure quality in STLC.
+         *Building the product
+      QC-Quality control
+         *Focusing on detecting defects.
+         *About testing & identifying issuse in product.
+         *Checking the product in built in right
+EXPLAIN ABOUT QA TESTING:
+        *QA testing is a systematic process that validate software functonally.
+        *It involves activities to ensure software quality by checking if it meets requirements.
+        PROCESS DRIVEN - Follow defined process and standards
+        PREVENTS DEFECTS-Focusse on early bug,detection and prevention.
+        COVERS ENTIRE SDLC-Involves planning ,desingn,testing and deployment.
+        *It require collabaration between devs ,tester and business stackholders.
+        *It ensure that final product in closely aligned with customer expectation.
+        Generally comprises multiple tasks:
+           *regression test
+           *Accessibility test 
+           *Usability test 
+           *perfomance test 
+           *Sress test
+EXPLAIN STLC WITH DIAGRAM:
+         STLC-software testing life cycle
+            1.Requirement analysis
+            2.Test planning 
+            3.Testcase development
+            4.Environment setup
+            5.Test execution
+            6.Test cycle closure
+
